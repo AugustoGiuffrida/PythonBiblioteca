@@ -1,9 +1,3 @@
-¡Claro que sí\! Un buen `README.md` es fundamental para cualquier proyecto.
-
-Basándome en el excelente `README.md` de tu proyecto `python_forestacion` y toda la lógica del `python_biblioteca` que hemos construido, he creado este documento completo para tu nuevo proyecto.
-
------
-
 # Sistema de Gestión de Biblioteca (PythonBiblioteca)
 
 [](https://www.python.org/downloads/)
@@ -766,9 +760,3 @@ Para extender el sistema (principio Abierto/Cerrado), sigue estos pasos:
     ```python
     mapa = recurso_factory.crear_recurso("mapa", titulo="Mapa de Mendoza", region="Cuyo")
     ```
-
------
-
-## Licencia
-
-Este proyecto es de código abierto y está disponible bajo la licencia MIT.
